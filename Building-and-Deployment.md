@@ -44,8 +44,8 @@ does the rest:
 
 ```bash
 # Bump the version in Cargo.toml and examples/modulefile first.
-git tag -a v0.2.1 -m "logger-rs 0.2.1"
-git push origin v0.2.1
+git tag -a v0.3.0 -m "logger-rs 0.3.0"
+git push origin v0.3.0
 ```
 
 The tag must match `Cargo.toml` exactly or the workflow fails — a binary whose
@@ -85,7 +85,7 @@ Handing people a binary to copy into `~/bin` does not scale past a handful of
 users and leaves everyone on a different version.
 
 ```bash
-VERSION=0.2.1
+VERSION=0.3.0
 PREFIX=/g/data/gb02/logger-rs/$VERSION
 
 mkdir -p "$PREFIX"
