@@ -18,8 +18,9 @@ Supports **cgroup v1** (Gadi today) and **cgroup v2** (unified hierarchy, what a
 RHEL 9 refresh would bring). The hierarchy in use is detected at startup and
 recorded in the output.
 
-The current release is built for PBS systems, including Gadi. SLURM support is
-in development.
+The current release supports PBS systems and includes Slurm collection
+validated on Setonix. Other Slurm sites still need validation, and available
+metrics depend on the site's cgroup and GPU configuration.
 
 ---
 
